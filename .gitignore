@@ -1,0 +1,18 @@
+# variáveis de ambiente e segredos
+.env
+.env.*
+*.key
+*.pem
+segredos.*
+
+# cópias de dados do banco
+*.dump
+*.backup
+*.csv
+
+# arquivos locais
+*.zip
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
