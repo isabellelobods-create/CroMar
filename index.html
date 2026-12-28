@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cronograma de férias</title>
+<title>CroMar</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <meta name="claude:search" content="Cronograma diário de férias de 27/12 a 01/02 em português. Permite marcar tarefas de casa, editar a lista do dia e acompanhar blocos de estudo pomodoro para cursos e concurso. Tema rosa e roxo, com barra lateral, calendário, registro de certificados de cursos, gráficos de métricas e progresso de horas. Aulas de Matemática e Português para concurso, com teoria, videoaulas, questões com resolução e dissertativas.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@600;800&display=swap">
 <style>
@@ -23,7 +24,7 @@ button:disabled{opacity:.4;cursor:default}
 <style>
 .app{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}
 aside{background:linear-gradient(170deg,var(--lado1),var(--lado2));color:#fff;padding:24px 16px;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;gap:22px}
-h1{font-size:1.8rem;line-height:1.1}
+h1{display:flex;align-items:center;gap:10px;font-size:1.8rem;line-height:1.1}h1 img{flex:none}h1 b{color:#ffa8da;font-weight:inherit}h1 small{display:block;margin-top:3px;font:400 .85rem var(--b);color:#e9cdf5}
 nav{display:flex;flex-direction:column;gap:8px}
 nav button{display:flex;gap:12px;align-items:center;background:transparent;border:0;color:#fff;text-align:left;padding:12px 14px}
 nav button:hover{background:#ffffff1f}nav button[aria-current="page"]{background:#fff;color:#8a0f62;font-weight:700}
@@ -94,7 +95,7 @@ textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px s
 </style>
 <div class="app" id="app">
 <aside id="lado">
-<h1>Cronograma de férias</h1>
+<h1><img src="logo.svg" alt="" width="52" height="52"><span>Cro<b>Mar</b><small>Cronograma de férias</small></span></h1>
 <nav aria-label="Seções">
 <button id="n-dia" data-v="dia"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>Meu dia</button>
 <button id="n-calendario" data-v="calendario"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Calendário</button>
