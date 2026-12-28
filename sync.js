@@ -40,8 +40,22 @@ function juntar(base, local, nuvem) {
   if (!db) { status.textContent = 'Sem conexão: salvando só neste aparelho.'; return; }
 
   const tela = document.createElement('div');
-  tela.style.cssText = 'position:fixed;inset:0;z-index:10;background:var(--bg);display:none;place-items:center;padding:16px';
-  tela.innerHTML = `<section class="bl" style="width:min(100%,360px)"><h2>Entrar</h2>
+  tela.id = 'login';
+  tela.style.display = 'none';
+  tela.innerHTML = `<style>
+      #login{position:fixed;inset:0;z-index:10;overflow-y:auto;place-items:center;padding:56px 16px 24px;
+        background:radial-gradient(circle at 92% 6%,#ffa8da40 0 130px,#0000 131px),
+          radial-gradient(circle at 4% 96%,#ff7cc840 0 180px,#0000 181px),
+          linear-gradient(150deg,#4a1466,#c2187f)}
+      #login section.bl{--card:#1c0b22;--bg:#35163f;--ink:#fff;--soft:#e9c4e2;--line:#8a4796;--brand:#ff7cc8;color-scheme:dark;background:var(--card);border-color:var(--line);color:var(--ink);width:min(100%,380px);border-radius:24px;padding:0 26px 14px;text-align:center;box-shadow:0 0 0 1px #ffa8da80,0 0 44px #ff7cc873,0 18px 48px #20052a80}
+      #login img{display:block;margin:-42px auto 10px;border:4px solid var(--card);border-radius:50%}
+      #login section.bl h2{font-size:2.2rem;color:var(--ink);margin:0}
+      #login h2 b{color:var(--brand);font-weight:inherit}
+      #login .sub{margin:0 0 20px}
+      #login form{text-align:left}
+    </style>
+    <section class="bl">
+    <img src="logo.svg" alt="" width="84" height="84"><h2>Cro<b>Mar</b></h2><p class="sub">Cronograma de férias</p>
     <form class="form">
       <label>E-mail<input type="email" autocomplete="username" required></label>
       <label>Senha<input type="password" autocomplete="current-password" required></label>
